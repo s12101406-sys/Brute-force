@@ -32,7 +32,7 @@
 #             if guess == target_secret:
 #                 end_time = time.time()
 #                 duration = end_time - start_time
-#                 print(f"\n🎉 Success! Found the match: '{guess}'")
+#                 print(f"\n Success! Found the match: '{guess}'")
 #                 print(f"Total attempts: {attempts}")
 #                 print(f"Time taken: {duration:.4f} seconds")
 #                 return guess
@@ -78,7 +78,7 @@ def brute_force_advanced(target_secret, max_length=4):
             if guess == target_secret:
                 end_time = time.time()
                 duration = end_time - start_time
-                print(f"\n\n🎉 Success! Found the match: '{guess}'")
+                print(f"\n\n Success! Found the match: '{guess}'")
                 print(f"Total attempts: {attempts}")
                 print(f"Time taken: {duration:.4f} seconds")
                 return guess
@@ -179,7 +179,7 @@ def crack_secret(target_secret, max_brute_length=4):
     
     if dict_result:
         duration = time.time() - start_time
-        print(f"\n🎉 Success! Found via Dictionary Attack: '{dict_result}'")
+        print(f"\n Success! Found via Dictionary Attack: '{dict_result}'")
         print(f"Time taken: {duration:.4f} seconds")
         return
 
@@ -188,7 +188,7 @@ def crack_secret(target_secret, max_brute_length=4):
     
     duration = time.time() - start_time
     if brute_result:
-        print(f"\n🎉 Success! Found via Brute-Force: '{brute_result}'")
+        print(f"\n Success! Found via Brute-Force: '{brute_result}'")
         print(f"Total brute-force attempts: {total_attempts}")
         print(f"Time taken: {duration:.4f} seconds")
     else:

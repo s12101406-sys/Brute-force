@@ -21,10 +21,10 @@ Rather than comparing plaintext strings, this tool audits cryptographic hashes a
 pip install bcrypt
 Quick Start
 1) Run a self-contained demo audit using the default PBKDF2 target (100,000 iterations):
-python hash_audit_bench.py --algo pbkdf2 --demo-secret "Adwaith2008"
+python hash_audit_bench.py --algo pbkdf2 --demo-secret "Password"
 
 2) Compare against fast unsalted SHA-256:
-python hash_audit_bench.py --algo sha256 --demo-secret "Adwaith2008"
+python hash_audit_bench.py --algo sha256 --demo-secret "password"
 
 3) Audit a custom wordlist and enable a short brute-force fallback:
 python hash_audit_bench.py \

@@ -19,7 +19,7 @@ Rather than comparing plaintext strings, this tool audits cryptographic hashes a
 
 
 
-Quick Start
+## Quick Start
 
 1) Run a self-contained demo audit using the default PBKDF2 target (100,000 iterations):
 
@@ -38,7 +38,7 @@ python hash_audit_bench.py \
   
 4) Audit an explicit hash target:
 
-# PBKDF2 format: iterations:salt_hex:digest_hex
+ PBKDF2 format: iterations:salt_hex:digest_hex
 python hash_audit_bench.py \
   --algo pbkdf2 \
   --target "100000:0102030405060708:<digest_hex>"

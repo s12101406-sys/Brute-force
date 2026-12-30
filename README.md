@@ -17,21 +17,27 @@ Rather than comparing plaintext strings, this tool audits cryptographic hashes a
 - Python 3.10+
 - Optional: `bcrypt` (required only when auditing `bcrypt` hashes)
 
-```bash
-pip install bcrypt
+
+
 Quick Start
+
 1) Run a self-contained demo audit using the default PBKDF2 target (100,000 iterations):
+
 python hash_audit_bench.py --algo pbkdf2 --demo-secret "Password"
 
 2) Compare against fast unsalted SHA-256:
+
 python hash_audit_bench.py --algo sha256 --demo-secret "password"
 
 3) Audit a custom wordlist and enable a short brute-force fallback:
+
 python hash_audit_bench.py \
   --algo sha256 \
   --wordlist ./wordlists/common.txt \
   --max-length 3
+  
 4) Audit an explicit hash target:
+
 # PBKDF2 format: iterations:salt_hex:digest_hex
 python hash_audit_bench.py \
   --algo pbkdf2 \
